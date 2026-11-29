@@ -3,6 +3,24 @@
 This lists the changes you notice when using the program. Versions without visible changes are not listed.
 This English list starts with version 1.10.0; earlier entries exist in German only.
 
+## 1.13.3 – 2026-11-29
+**Fixed**
+- In a small window part of the right side was cut off (search, “System”, notes, “Save as MP3”). Everything fits now; the MP3 button is simply labelled “MP3” there.
+
+## 1.13.2 – 2026-11-29
+**Fixed**
+- SONQIVO could close while marking a new loop in the waveform.
+
+**Changed**
+- “Order” is now called “Playlist order”.
+
+## 1.13.1 – 2026-11-24
+**Changed**
+- On smaller screens (laptops) the lower area is more compact: the library and notes get more room and are easier to read. The knobs in the “Tempo & Pitch” tab and the tempo trainer are slightly smaller there.
+- “Order”, “Pause after each song” and “Repeat list” now sit in the status bar at the bottom.
+- The free version also offers new versions for download.
+- SONQIVO now starts only once: a second start brings the running window to the front. The installer tells you if SONQIVO is still running.
+
 ## 1.13.0 – 2026-11-16
 **Changed**
 - “Contact” and “Report a bug” now work by email only (kontakt@sonqivo.de).
