@@ -2,6 +2,24 @@
 
 Hier stehen die Änderungen, die du beim Benutzen bemerkst. Versionen ohne sichtbare Änderung sind nicht aufgeführt.
 
+## 1.13.3 – 2026-11-29
+**Behoben**
+- Bei kleinem Fenster war rechts ein Teil abgeschnitten (Suche, „System“, Notizen, „Als MP3 speichern“). Jetzt passt alles; der MP3-Knopf heißt dort kurz „MP3“.
+
+## 1.13.2 – 2026-11-29
+**Behoben**
+- Beim Markieren eines neuen Loops in der Wellenform konnte sich SONQIVO beenden.
+
+**Geändert**
+- „Reihenfolge“ heißt jetzt „Playlist-Reihenfolge“.
+
+## 1.13.1 – 2026-11-24
+**Geändert**
+- Auf kleineren Bildschirmen (Laptops) ist der untere Bereich kompakter: Bibliothek und Notizen bekommen mehr Platz und sind besser lesbar. Die Regler im Reiter „Tempo & Tonhöhe“ und der Tempo-Trainer sind dort etwas kleiner.
+- „Reihenfolge“, „Nach jedem Song pausieren“ und „Liste wiederholen“ stehen jetzt in der Statusleiste unten.
+- Auch die Free-Version bietet neue Versionen zum Herunterladen an.
+- SONQIVO startet nur noch einmal: Ein zweiter Start holt das laufende Fenster nach vorn. Der Installer meldet, wenn SONQIVO noch läuft.
+
 ## 1.13.0 – 2026-11-16
 **Geändert**
 - „Kontakt“ und „Fehler melden“ funktionieren jetzt nur noch per E-Mail (kontakt@sonqivo.de).
