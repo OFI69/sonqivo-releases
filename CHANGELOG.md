@@ -2,6 +2,27 @@
 
 Hier stehen die Änderungen, die du beim Benutzen bemerkst. Versionen ohne sichtbare Änderung sind nicht aufgeführt.
 
+## 1.15.1 – 2026-12-18
+**Neu**
+- In der Songliste zeigt 📄, dass eine PDF angehängt ist, und 🔧, dass Tempo, Tonhöhe, Feintuning oder Equalizer verändert sind. In einer Playlist mit eigenen Werten steht 🔧★. Fahre mit der Maus über den Titel, um die Werte zu sehen.
+
+## 1.15.0 – 2026-12-18
+**Neu**
+- **Noten & PDF** (Pro): Zu jedem Song kannst du eine oder mehrere PDFs anhängen (Noten, Texte, Akkorde). Sie öffnen sich in einem eigenen Fenster untereinander, mit Zoom. Knopf „PDF“ bei den Notizen.
+- **Notizzettel** (Pro): Klebe virtuelle Zettel auf die Seiten – verschieben, Größe ändern, Farbe wählen, zuklappen. Deine PDF bleibt unverändert.
+- **Eigene Werte je Playlist** (Pro): Mit dem Haken „Eigene Werte der Playlist“ links unter den Playlisten werden Tempo, Tonhöhe, Equalizer und Loop nur für diese Playlist gespeichert. Derselbe Song kann so in „Probe“ anders klingen als in „Auftritt“.
+- Das Playlist-Backup nimmt PDFs, Notizzettel und die eigenen Werte mit.
+
+## 1.14.0 – 2026-12-18
+**Neu**
+- **Anzählen** (Pro): Im Reiter „Loops“ zählt SONQIVO 1 oder 2 Takte an – beim Start oder vor jedem Loop-Durchlauf. Die Zahl erscheint groß in der Wellenform.
+- **Wellenform per Tastatur:** `+` / `−` zoomen, `0` zeigt den ganzen Song, `Z` zoomt auf den Loop, Strg + Pfeil schiebt die Ansicht. Beim Zoomen zeigt ein schmaler Balken, wo du bist.
+- **Eigene Tastenkürzel:** Unter System → Einstellungen → „Tastenkürzel …“ lässt sich jede Taste ändern. Damit funktionieren auch Fußschalter, die sich wie eine Tastatur verhalten.
+- Umschalt + Pfeil springt 1 Sekunde, Bild auf / Bild ab springt von Marker zu Marker.
+
+**Geändert**
+- Eine von Hand verschobene Ansicht bleibt beim Abspielen stehen.
+
 ## 1.13.3 – 2026-11-29
 **Behoben**
 - Bei kleinem Fenster war rechts ein Teil abgeschnitten (Suche, „System“, Notizen, „Als MP3 speichern“). Jetzt passt alles; der MP3-Knopf heißt dort kurz „MP3“.
