@@ -3,6 +3,27 @@
 This lists the changes you notice when using the program. Versions without visible changes are not listed.
 This English list starts with version 1.10.0; earlier entries exist in German only.
 
+## 1.15.1 – 2026-12-18
+**New**
+- In the song list 📄 shows that a PDF is attached, and 🔧 that tempo, pitch, fine tuning or equalizer are changed. In a playlist with own values you see 🔧★. Hover over the title to see the values.
+
+## 1.15.0 – 2026-12-18
+**New**
+- **Sheets & PDF** (Pro): attach one or several PDFs to each song (sheet music, lyrics, chords). They open in their own window, one below the other, with zoom. Button “PDF” next to the notes.
+- **Sticky notes** (Pro): stick virtual notes on the pages – move, resize, pick a colour, collapse. Your PDF stays unchanged.
+- **Own values per playlist** (Pro): with the checkbox “Playlist has own values” below the playlists, tempo, pitch, equalizer and loop are saved for that playlist only. The same song can sound different in “Rehearsal” and in “Gig”.
+- The playlist backup includes PDFs, sticky notes and the own values.
+
+## 1.14.0 – 2026-12-18
+**New**
+- **Count-in** (Pro): in the “Loops” tab SONQIVO counts in 1 or 2 bars – on start or before every loop pass. The number is shown large in the waveform.
+- **Waveform by keyboard:** `+` / `−` zoom, `0` shows the whole song, `Z` zooms to the loop, Ctrl + arrow scrolls the view. While zoomed, a slim bar shows where you are.
+- **Your own shortcuts:** System → Settings → “Keyboard shortcuts …” lets you change every key. Foot switches that act like a keyboard work this way too.
+- Shift + arrow jumps 1 second, Page Up / Page Down jumps between markers.
+
+**Changed**
+- A view you have scrolled by hand stays put during playback.
+
 ## 1.13.3 – 2026-11-29
 **Fixed**
 - In a small window part of the right side was cut off (search, “System”, notes, “Save as MP3”). Everything fits now; the MP3 button is simply labelled “MP3” there.
