@@ -2,6 +2,10 @@
 
 Hier stehen die Änderungen, die du beim Benutzen bemerkst. Versionen ohne sichtbare Änderung sind nicht aufgeführt.
 
+## 1.15.2 – 2026-12-19
+**Geändert**
+- Kleineres Programmpaket: Bestandteile, die SONQIVO nicht benutzt, werden nicht mehr mitgeliefert.
+
 ## 1.15.1 – 2026-12-18
 **Neu**
 - In der Songliste zeigt 📄, dass eine PDF angehängt ist, und 🔧, dass Tempo, Tonhöhe, Feintuning oder Equalizer verändert sind. In einer Playlist mit eigenen Werten steht 🔧★. Fahre mit der Maus über den Titel, um die Werte zu sehen.
