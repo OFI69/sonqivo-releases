@@ -3,6 +3,10 @@
 This lists the changes you notice when using the program. Versions without visible changes are not listed.
 This English list starts with version 1.10.0; earlier entries exist in German only.
 
+## 1.15.2 – 2026-12-19
+**Changed**
+- Smaller program package: components SONQIVO does not use are no longer shipped.
+
 ## 1.15.1 – 2026-12-18
 **New**
 - In the song list 📄 shows that a PDF is attached, and 🔧 that tempo, pitch, fine tuning or equalizer are changed. In a playlist with own values you see 🔧★. Hover over the title to see the values.
